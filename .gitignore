@@ -1,0 +1,7 @@
+*.log
+objs/
+jpeg-9d/
+backends-1.3.1/
+build/
+scand
+!bin/scand
